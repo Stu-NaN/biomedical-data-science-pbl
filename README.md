@@ -17,6 +17,7 @@
 | [第 8 讲 线性模型 LDA 与 Logistic Regression](lessons/08-linear-models/README.md) | 用户本次确认的作业已归档 | 18 |
 | [第 9 讲 SVM 与 Margin](lessons/09-svm/README.md) | 用户本次确认的作业已归档 | 25 |
 | [第 10 讲 集成学习与 Bootstrapping](lessons/10-ensemble/README.md) | 已归档历史补充作业 | 12 |
+| [第 11 讲 欠拟合与过拟合](lessons/11-overfitting/README.md) | 工作单、图表及 E1–E7 复现实测 | — |
 
 课纲与课堂编号不完全一致，本仓库按实际课件编号归档，并合并高维与降维主题。
 原文件名中的编号不静默改写，见 [课次对应表](course/lesson-map.csv)。
@@ -73,6 +74,8 @@ python lessons/09-svm/src/analyze.py
 有意修改代码或重新生成结果后，运行 `python tools/update_file_index.py` 更新文件索引，
 再运行归档校验。导入原件的哈希清单不会因此改写，原件变化仍会报错。
 Git 不自动转换换行符，确保跨系统克隆后源文件哈希保持一致。
+
+第 11 讲需另备课程原始 ZIP，由[专用入口](lessons/11-overfitting/README.md#复现)运行，不包含在 `tools/run_lesson.py all`。
 
 基础分析入口已在本机运行通过；这不等于全部历史作业、PPT、Word 和 Notebook
 都已重建。高维入口只检查开发集 PCA 和距离集中，不重跑 UMAP。

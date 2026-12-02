@@ -8,3 +8,4 @@
 08-linear-models,第 8 讲 线性模型 LDA 与 Logistic Regression,7,线性概率模型、共线性、阈值与评价协议
 09-svm,第 9 讲 SVM 与 Margin,8,间隔、支持向量、C、核函数与尺度
 10-ensemble,第 10 讲 集成学习与 Bootstrapping,9,Bagging、随机森林、Boosting 与验证
+11-overfitting,第 11 讲 欠拟合与过拟合的识别,未对应,模型复杂度、样本量、泄露、选择偏差和分布变化

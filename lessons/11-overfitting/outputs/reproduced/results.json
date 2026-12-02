@@ -1,0 +1,43 @@
+{
+  "wdbc": {
+    "train": {
+      "records": 398,
+      "malignant": 148
+    },
+    "validation": {
+      "records": 171,
+      "malignant": 64
+    }
+  },
+  "counts": {
+    "E1-complexity": 6,
+    "E1-sample-features": 80,
+    "E2-cv": 50,
+    "E2-case-deletion": 398,
+    "E3-scaling": 2,
+    "E4-feature-selection": 200,
+    "E5-patient-split": 20,
+    "E6-repeated-selection": 500,
+    "E7-domain-shift": 4,
+    "E4-k5": 200
+  },
+  "seed": 1111,
+  "zip_sha256": "18b46c79ea914c1f9b74edf24a226296ea851a08013f5dfe16f724d0f24ebbe7",
+  "input_sha256": {
+    "data/wdbc.csv": "db5fe6fc4a549d779340f8ac8990598077d9520405b6560fef89498d74196033",
+    "data/null-omics.csv": "79c36383f8006408b4c7822fcc5c97c932436d136e85975789b3802e74dd4462",
+    "data/repeated-patients.csv": "b3057a6c491c4b8266be326966637e747de23a6d4fe0b3b5c8993ee9e05dfbcc",
+    "data/manifest.json": "0dfd008a82f143e9f84b8b7ab4b455f230798813f37b47b782999c8139127ccb",
+    "scripts/run_experiments.py": "6834377485811e9d86468e904c6d55434d1fb5b2efbcc6d46a0ba3703edaf984"
+  },
+  "locked_test_label_files_opened": false,
+  "held_out_evaluation_performed": false,
+  "scope": "No independent real-patient test; E6 fresh audit and E7 new site are simulations.",
+  "versions": {
+    "python": "3.12.13",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.8.0"
+  }
+}

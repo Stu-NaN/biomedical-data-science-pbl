@@ -339,9 +339,9 @@ def run(lesson):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("lesson", choices=[*LESSONS, "all"])
+    parser.add_argument("lesson", choices=[*sorted(FUNCTIONS), "all"])
     args = parser.parse_args()
-    for lesson in LESSONS if args.lesson == "all" else [args.lesson]:
+    for lesson in sorted(FUNCTIONS) if args.lesson == "all" else [args.lesson]:
         run(lesson)
 
 
