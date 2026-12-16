@@ -1,0 +1,25 @@
+{
+  "n_checked": 4968,
+  "n_overlap": 276,
+  "n_overlap_clean": 264,
+  "n_code_overlap": 201,
+  "test_groups": 609,
+  "n0": 82,
+  "n1": 610,
+  "kept_groups": 408,
+  "bootstrap_reps": 2000,
+  "vs_global": {
+    "estimate": 0.9544753527160564,
+    "interval": [
+      0.17432880206647808,
+      1.7855685056592174
+    ]
+  },
+  "vs_raw": {
+    "estimate": -0.47309647569543617,
+    "interval": [
+      -1.4124557125688015,
+      0.48552647693213796
+    ]
+  }
+}

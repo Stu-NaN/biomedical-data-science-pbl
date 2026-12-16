@@ -45,6 +45,15 @@ def main():
             "bytes": path.stat().st_size,
             "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
         })
+        if relative.parts[0] == "final-project":
+            rows[-1].update({
+                "source": "final-project",
+                "category": relative.parts[1] if len(relative.parts) > 2 else "project-guide",
+                "related_code": "final-project/src/analyze.py",
+                "related_history": "final-project/PLAN.md",
+                "related_ai_dialogue": "final-project/README.md",
+                "association": "Project navigation and AI disclosure only; no chat transcript.",
+            })
     with (ROOT / "provenance/file-index.csv").open("w", encoding="utf-8-sig", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=FIELDS)
         writer.writeheader()

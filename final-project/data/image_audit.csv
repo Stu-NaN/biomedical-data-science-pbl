@@ -1,0 +1,8 @@
+dataset,train,train_repeat,n0,n1,overlap,test_repeat,conflicting_hashes,clean_n0,clean_n1
+zhanglab,1249,1,234,390,0,3,0,234,387
+chexpert,4499,0,250,250,0,0,0,250,250
+sarscov2,1000,0,229,229,0,0,0,229,229
+isic,6705,2,123,70,0,0,0,123,70
+br35h,1000,1,500,1500,0,0,0,500,1500
+aptos,1000,1,805,1857,5,122,2,799,1734
+oct,4000,9,242,726,12,0,0,230,726
