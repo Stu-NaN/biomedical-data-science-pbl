@@ -43,7 +43,7 @@ python src/talk.py
 soffice --headless --convert-to pdf --outdir paper paper/相似参照与医学图像异常排序.docx
 ```
 
-`paper/manuscript.txt` 为排版源文，`===` 表示换页，`%` 和 `!` 引入表和图。表中实测值与图表从数据文件读入，正文、说明和讲稿基于本次归档结果撰写，不会随新数据自动改写。`talk/逐页讲稿与答辩.md` 的 12 个定时段写入演讲者备注；现场用时计划约 9 分 40 秒，留 20 秒机动。PDF 由 LibreOffice 26.2.4.2 在 Windows 上排版。使用 Word、微软雅黑、宋体、Arial 和 Times New Roman 可接近原版；以 PDF 为固定版面。
+`paper/manuscript.txt` 为排版源文，`===` 表示换页，`%` 和 `!` 引入表和图。表中实测值与图表从数据文件读入，正文、说明和讲稿基于本次归档结果撰写，不会随新数据自动改写。`talk/逐页讲稿与答辩.md` 的 12 个定时段写入演讲者备注；现场用时计划约 9 分 50 秒，留 10 秒机动。PDF 由 LibreOffice 26.2.4.2 在 Windows 上排版。使用 Word、微软雅黑、宋体、Arial 和 Times New Roman 可接近原版；以 PDF 为固定版面。
 
 ## 复现边界与 AI 使用
 
