@@ -1,0 +1,56 @@
+{
+  "svg_quality": "12/12 passed without warnings",
+  "editable_text_shapes": 252,
+  "slide_count": 12,
+  "notes_count": 12,
+  "narration_cjk": 2405,
+  "pdf_pages": {
+    "slides": 12,
+    "script": 12,
+    "handbook": 7
+  },
+  "illustrative_data_labeled": true,
+  "new_experiment_data": false,
+  "human_timing_tested": false,
+  "nature_structure_audit": {
+    "high": 0,
+    "medium": 0,
+    "low": 37
+  },
+  "tests": [
+    "src/verify.py",
+    "src/verify_redesign.py"
+  ],
+  "files": [
+    {
+      "name": "相似参照与异常排序_科研重设计版.pptx",
+      "bytes": 67497,
+      "sha256": "beb0b0f06c0d8a14c4b114a5e3e89908905d2314ba2e36a738a5b362cde99292"
+    },
+    {
+      "name": "相似参照与异常排序_科研重设计版.pdf",
+      "bytes": 382948,
+      "sha256": "cfc3e602fb253c9a1a3f409d22979bd4cc0dce5ba7faf0603b8debff0c287ff7"
+    },
+    {
+      "name": "科研重设计版_逐页口语稿.docx",
+      "bytes": 1562322,
+      "sha256": "b7a61044c8194a6308648531b1663efa9caf892dd83bd999e136eaa947fcf288"
+    },
+    {
+      "name": "科研重设计版_逐页口语稿.pdf",
+      "bytes": 1402866,
+      "sha256": "d25d5276e8cfb4c8035977bf4b212fef6aac45f9eb095f95cc17b639d621c0c2"
+    },
+    {
+      "name": "研究问题与答辩读懂手册.docx",
+      "bytes": 18736,
+      "sha256": "827c06d92afd303dc243386e5d77bab14fdb6c647ef1c698af16e20e0b5cc6d7"
+    },
+    {
+      "name": "研究问题与答辩读懂手册.pdf",
+      "bytes": 442801,
+      "sha256": "5e0bad36312d970a1b1e1447a51aaa0ef87b586f062f278262d12f91bb2909dd"
+    }
+  ]
+}

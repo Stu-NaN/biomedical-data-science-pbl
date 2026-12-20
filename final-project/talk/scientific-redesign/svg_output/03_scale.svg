@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei" fill="#202A34">
+<rect width="1280" height="720" fill="#FCFCFA"/>
+<g id="question"><text x="56" y="83" font-size="36" font-weight="bold">同样比平均值多 10，哪一格更值得注意？</text>
+<text x="57" y="138" font-size="24" fill="#69727D">看它平时波动多大。这里把每一格误差的标准差叫作“尺度”。</text></g>
+<g id="example"><text x="57" y="220" font-size="20" font-weight="bold" fill="#C26A4A">教学示意，非实验数据</text>
+<text x="424" y="220" font-size="24" font-weight="bold">全库 512 张</text><text x="828" y="220" font-size="24" font-weight="bold" fill="#008C82">相似的 32 张</text>
+<line x1="56" x2="1224" y1="247" y2="247" stroke="#69727D" stroke-width="2"/>
+<text x="56" y="322" font-size="28" font-weight="bold">位置 A</text><text x="56" y="363" font-size="20" fill="#69727D">相似图在这里波动小</text>
+<text x="424" y="345" font-size="42" font-family="Arial">10 ÷ 10 = 1</text>
+<text x="828" y="345" font-size="42" font-family="Arial">10 ÷ 2 =</text><text x="1037" y="347" font-size="64" font-weight="bold" font-family="Arial" fill="#008C82">5</text>
+<line x1="56" x2="1224" y1="405" y2="405" stroke="#DEE3E6" stroke-width="2"/>
+<text x="56" y="469" font-size="28" font-weight="bold">位置 B</text><text x="56" y="510" font-size="20" fill="#69727D">相似图在这里波动大</text>
+<text x="424" y="492" font-size="42" font-family="Arial">10 ÷ 10 = 1</text>
+<text x="828" y="492" font-size="42" font-family="Arial">10 ÷ 20 =</text><text x="1037" y="494" font-size="64" font-weight="bold" font-family="Arial" fill="#008C82">0.5</text>
+<line x1="56" x2="1224" y1="549" y2="549" stroke="#69727D" stroke-width="2"/></g>
+<g id="interpretation"><text x="56" y="607" font-size="28" font-weight="bold">按相似图的波动来衡量，A 偏高了 5 个标准差，B 只偏高了半个。</text>
+<text x="57" y="659" font-size="18" fill="#69727D">两处的平均值始终取自全库。为方便心算，示例省略分母中的 0.0001。</text><text x="1222" y="675" font-size="18" text-anchor="end" fill="#69727D">03</text></g>
+</svg>

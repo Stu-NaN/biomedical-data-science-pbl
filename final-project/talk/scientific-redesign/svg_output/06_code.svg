@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei" fill="#202A34">
+<rect width="1280" height="720" fill="#FCFCFA"/>
+<g id="headline"><text x="56" y="83" font-size="36" font-weight="bold">代码里，哪一行决定每一格的权重？</text>
+<text x="57" y="137" font-size="24" fill="#69727D">把一次批量计算展开成一张图。q 是待评图的特征向量，bank 存着 512 张参照图的特征向量。</text></g>
+<g id="code-pane"><rect x="56" y="190" width="1168" height="336" fill="#EEF1F4"/>
+<rect x="56" y="358" width="1168" height="84" fill="#ECF5F2"/><rect x="56" y="358" width="6" height="84" fill="#008C82"/>
+<text x="82" y="242" font-family="Consolas" font-size="20" fill="#69727D">01</text><text x="145" y="242" font-family="Consolas" font-size="24">idx = np.argsort(-(q @ bank.T))[:32]</text>
+<text x="82" y="326" font-family="Consolas" font-size="20" fill="#69727D">02</text><text x="145" y="326" font-family="Consolas" font-size="24">nn = maps[idx]</text>
+<text x="82" y="410" font-family="Consolas" font-size="20" fill="#008C82">03</text><text x="145" y="410" font-family="Consolas" font-size="24" fill="#008C82" font-weight="bold">sd = nn.std(axis=0) + 1e-4</text>
+<text x="82" y="494" font-family="Consolas" font-size="20" fill="#69727D">04</text><text x="145" y="494" font-family="Consolas" font-size="24">score = ((x_map - mu) / sd).mean()</text>
+<line x1="677" y1="209" x2="677" y2="507" stroke="#DEE3E6" stroke-width="2"/></g>
+<g id="explain"><text x="715" y="242" font-size="24">取相似度最高的 32 个编号</text><text x="715" y="326" font-size="24">取出误差图，形状为 32 × 2 × 56 × 56</text>
+<text x="715" y="410" font-size="24" fill="#008C82" font-weight="bold">沿 32 张图求标准差，保留每个格子</text><text x="715" y="494" font-size="24">减全库均值，除以尺度，最后取平均</text></g>
+<g id="baseline"><text x="56" y="596" font-size="24" font-weight="bold">全库法的分母</text><text x="257" y="596" font-size="24" font-family="Consolas" fill="#3277A8">sd = maps.std(axis=0) + 1e-4</text><text x="715" y="596" font-size="24">两套分母的形状都是 2 × 56 × 56</text>
+<text x="57" y="664" font-size="18" fill="#69727D">据 src/extract.py 的检索与 score() 简化。mu = maps.mean(axis=0)，标准差采用 ddof = 0。</text>
+<text x="1222" y="675" font-size="18" fill="#69727D" text-anchor="end">06</text></g></svg>

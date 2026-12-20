@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="ending" font-family="Microsoft YaHei" fill="#202A34">
+<rect width="1280" height="720" fill="#FCFCFA"/>
+<g id="conclusion"><text x="56" y="99" font-size="42" font-weight="bold">在这七项任务中，相似参照有帮助</text>
+<text x="57" y="157" font-size="24" fill="#69727D">本作业的贡献，是对固定模型输出上的一项评分选择，给出可复算的比较和反例。</text></g>
+<g id="takeaway"><text x="58" y="291" font-family="Arial" font-size="120" font-weight="bold" fill="#008C82">+1.12</text><text x="451" y="284" font-size="28">AUROC 百分点</text><text x="58" y="347" font-size="24">相似 32 张的逐位置尺度，相对全库尺度的七任务等权平均增益</text></g>
+<g id="exception"><line x1="56" x2="1224" y1="396" y2="396" stroke="#DEE3E6" stroke-width="2"/>
+<text x="56" y="451" font-size="28" font-weight="bold" fill="#C26A4A">保留 OCT 反例</text><text x="360" y="451" font-size="24">近邻高于全库，仍低于模型原始分数。</text>
+<text x="56" y="511" font-size="28" font-weight="bold">下一步</text><text x="360" y="511" font-size="24">按患者划分 → 锁定评分规则 → 外部中心 → 相同复核名额</text></g>
+<g id="closing"><text x="56" y="623" font-size="28" font-weight="bold">要验证的是，换一种打分方式，能否让有限的复核时间更有效。</text>
+<text x="56" y="674" font-size="18" fill="#69727D">本轮为回顾性后处理评分比较。AUROC 衡量排序，尚未验证实际复核收益。</text><text x="1222" y="685" text-anchor="end" font-size="18" fill="#69727D">12</text></g></svg>

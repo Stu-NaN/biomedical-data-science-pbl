@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei" fill="#202A34">
+<rect width="1280" height="720" fill="#FCFCFA"/>
+<g id="headline"><text x="56" y="83" font-size="36" font-weight="bold">结果能复算，也要说清楚它覆盖了什么</text><text x="57" y="137" font-size="24" fill="#69727D">把误差图、图像对计分、独立 AUROC 和汇总表连起来核对，保留原始评分作为基线。</text></g>
+<g id="audit-chain"><text x="56" y="225" font-size="24" font-weight="bold">同次训练结果</text><text x="56" y="269" font-size="20" fill="#69727D">确认两套评分可配对</text>
+<line x1="259" x2="345" y1="235" y2="235" stroke="#008C82" stroke-width="2"/><polygon points="343,228 357,235 343,242" fill="#008C82"/>
+<text x="382" y="225" font-size="24" font-weight="bold">图像对计分</text><text x="382" y="269" font-size="20" fill="#69727D">平手按半分计入</text>
+<line x1="565" x2="653" y1="235" y2="235" stroke="#008C82" stroke-width="2"/><polygon points="650,228 664,235 650,242" fill="#008C82"/>
+<text x="689" y="225" font-size="24" font-weight="bold">独立 AUROC</text><text x="689" y="269" font-size="20" fill="#69727D">核对改善减损失</text>
+<line x1="872" x2="963" y1="235" y2="235" stroke="#008C82" stroke-width="2"/><polygon points="960,228 974,235 960,242" fill="#008C82"/>
+<text x="998" y="225" font-size="24" font-weight="bold">任务汇总表</text><text x="998" y="269" font-size="20" fill="#69727D">逐项核对论文数字</text></g>
+<g id="correction"><rect x="56" y="316" width="1168" height="65" fill="#ECF5F2"/><text x="78" y="358" font-size="24">复算修正了旧基线的运行配对，最大影响 0.517 个百分点。修正后的同次运行才进入比较。</text></g>
+<g id="limits"><text x="56" y="446" font-size="28" font-weight="bold">目前的证据边界</text><text x="56" y="495" font-size="24">历史数据已查看</text><text x="56" y="535" font-size="20" fill="#69727D">属于回顾性、探索性分析</text>
+<text x="464" y="495" font-size="24">“相似”由 ImageNet 特征定义</text><text x="464" y="535" font-size="20" fill="#69727D">可能受设备、亮度或裁剪影响</text>
+<text x="946" y="495" font-size="24">尚缺患者独立验证</text><text x="946" y="535" font-size="20" fill="#69727D">也未开展外部中心验证</text></g>
+<g id="ai-disclosure"><line x1="56" x2="1224" y1="581" y2="581" stroke="#DEE3E6" stroke-width="2"/>
+<text x="56" y="626" font-size="20">Codex 辅助复算、制图和材料制作；Claude 参与叙事与版式审阅。关键数字回查归档表和代码。</text><text x="56" y="666" font-size="18" fill="#69727D">固定模型下的条件区间未包含重新训练或跨中心变化。自动复算也无法验证未知的真实患者身份。</text><text x="1222" y="685" text-anchor="end" font-size="18" fill="#69727D">11</text></g></svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei" fill="#202A34">
+<rect width="1280" height="720" fill="#FCFCFA"/>
+<g id="problem">
+<text x="56" y="83" font-size="36" font-weight="bold">异常检测在这里要解决什么问题？</text>
+<text x="57" y="137" font-size="24" fill="#69727D">假设有一批图等着复核。先看哪一张？模型给每张图打分，再按分数从高到低排队。</text>
+</g>
+<g id="model-output">
+<text x="58" y="224" font-size="24" font-weight="bold">模型给出两张误差图</text>
+<rect x="113" y="260" width="166" height="166" fill="#DEE3E6" stroke="#69727D" stroke-width="2"/>
+<rect x="78" y="290" width="166" height="166" fill="#EEF1F4" stroke="#69727D" stroke-width="2"/>
+<rect x="161" y="331.5" width="41.5" height="41.5" fill="#008C82"/>
+<rect x="119.5" y="373" width="41.5" height="41.5" fill="#DEE3E6"/>
+<path d="M119.5 290 V456 M161 290 V456 M202.5 290 V456 M78 331.5 H244 M78 373 H244 M78 414.5 H244" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+<path d="M183 351 H306 V298 H371" stroke="#008C82" stroke-width="2" fill="none"/>
+<text x="309" y="282" font-size="18" fill="#008C82">一格</text>
+<text x="58" y="513" font-size="20">每个视图有 56 × 56 个位置</text>
+<text x="58" y="551" font-size="18" fill="#69727D">网格为教学示意，非原始影像</text>
+</g>
+<g id="aggregation">
+<line x1="310" y1="382" x2="412" y2="382" stroke="#69727D" stroke-width="2"/><polygon points="409,374 427,382 409,390" fill="#69727D"/>
+<text x="461" y="224" font-size="24" font-weight="bold" fill="#008C82">把每格误差合成一个分数</text>
+<text x="461" y="329" font-family="Arial" font-size="64" font-weight="bold">6,272</text>
+<text x="670" y="326" font-size="24">个数</text>
+<path d="M467 364 H749 L675 413 H540 Z" fill="#ECF5F2" stroke="#008C82" stroke-width="2"/>
+<text x="608" y="398" font-size="18" text-anchor="middle" fill="#008C82" font-weight="bold">除以尺度后取平均</text>
+<text x="608" y="471" font-size="32" font-weight="bold" text-anchor="middle" fill="#008C82">一个异常分数</text>
+<text x="461" y="531" font-size="20">本作业比较每格的权重怎么算</text>
+</g>
+<g id="priority">
+<line x1="791" y1="382" x2="865" y2="382" stroke="#69727D" stroke-width="2"/><polygon points="863,374 881,382 863,390" fill="#69727D"/>
+<text x="914" y="224" font-size="24" font-weight="bold">按分数排复核顺序</text>
+<text x="915" y="311" font-size="20">图 A</text><rect x="978" y="286" width="223" height="30" fill="#008C82"/>
+<text x="915" y="381" font-size="20">图 B</text><rect x="978" y="356" width="153" height="30" fill="#69727D"/>
+<text x="915" y="451" font-size="20">图 C</text><rect x="978" y="426" width="71" height="30" fill="#69727D"/>
+<text x="915" y="513" font-size="20">分数高的图优先复核</text>
+<text x="915" y="551" font-size="18" fill="#69727D">排序示意，条长代表分数</text>
+</g>
+<g id="boundary"><line x1="56" y1="599" x2="1224" y2="599" stroke="#DEE3E6" stroke-width="2"/>
+<text x="56" y="652" font-size="24">评分时看不到评估标签。排完队再对照标签，检查异常图是否更靠前。</text>
+<text x="1222" y="675" font-size="18" fill="#69727D" text-anchor="end">02</text></g>
+</svg>

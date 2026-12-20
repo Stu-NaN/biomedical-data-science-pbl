@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei" fill="#202A34">
+<rect width="1280" height="720" fill="#FCFCFA"/>
+<g id="headline"><text x="56" y="83" font-size="36" font-weight="bold">一个模型算误差，另一个模型找相似图</text>
+<text x="57" y="137" font-size="24" fill="#69727D">两条支路都使用已有输出。重新计算的部分从选出参照图以后开始。</text></g>
+<g id="origin"><text x="57" y="333" font-size="24" font-weight="bold">待评分图</text><text x="57" y="377" font-size="20" fill="#69727D">及 512 张</text><text x="57" y="410" font-size="20" fill="#69727D">训练参照图</text>
+<path d="M177 357 H201 V248 H237 M201 357 V464 H237" fill="none" stroke="#69727D" stroke-width="2"/>
+<polygon points="235,241 249,248 235,255" fill="#69727D"/><polygon points="235,457 249,464 235,471" fill="#69727D"/></g>
+<g id="error-branch"><text x="270" y="229" font-size="24" font-weight="bold">双视图重建模型</text>
+<text x="270" y="272" font-size="20" fill="#69727D">原图与旋转 180° 的图</text><text x="270" y="308" font-size="20" fill="#69727D">比较编码与重建特征</text>
+<line x1="483" x2="544" y1="248" y2="248" stroke="#69727D" stroke-width="2"/><polygon points="542,241 556,248 542,255" fill="#69727D"/>
+<text x="579" y="229" font-size="24" font-weight="bold">每张图的误差图</text>
+<text x="579" y="272" font-size="20" fill="#69727D">每个位置的重建误差</text><text x="579" y="308" font-size="20" fill="#69727D">2 × 56 × 56 个值</text>
+<path d="M809 248 H916 V337 H956" fill="none" stroke="#69727D" stroke-width="2"/><polygon points="953,330 967,337 953,344" fill="#69727D"/></g>
+<g id="retrieve-branch"><text x="270" y="445" font-size="24" font-weight="bold">冻结的 ResNet-50</text>
+<text x="270" y="488" font-size="20" fill="#69727D">ImageNet 预训练</text><text x="270" y="524" font-size="20" fill="#69727D">输出 2,048 维单位向量</text>
+<line x1="505" x2="544" y1="464" y2="464" stroke="#008C82" stroke-width="2"/><polygon points="542,457 556,464 542,471" fill="#008C82"/>
+<text x="579" y="445" font-size="24" font-weight="bold" fill="#008C82">取最相似的 32 张</text>
+<text x="579" y="488" font-size="20" fill="#69727D">按余弦相似度从高到低排</text><text x="579" y="524" font-size="20" fill="#69727D">返回参照图的编号</text>
+<path d="M839 464 H916 V393 H956" fill="none" stroke="#008C82" stroke-width="2"/><polygon points="953,386 967,393 953,400" fill="#008C82"/></g>
+<g id="rescore"><rect x="978" y="245" width="246" height="240" fill="#ECF5F2"/>
+<text x="1000" y="296" font-size="24" font-weight="bold" fill="#008C82">重新评分</text><text x="1000" y="345" font-size="20">按编号取出误差图</text><text x="1000" y="384" font-size="20">逐格计算标准差</text><text x="1000" y="423" font-size="20">再给待评图打分</text></g>
+<g id="comparison"><line x1="56" x2="1224" y1="589" y2="589" stroke="#DEE3E6" stroke-width="2"/>
+<text x="56" y="646" font-size="24">全库法跳过检索，直接用 512 张参照图逐格计算标准差。两种方法都保留同一套误差图。</text>
+<text x="1222" y="675" text-anchor="end" font-size="18" fill="#69727D">04</text></g></svg>

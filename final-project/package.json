@@ -1,0 +1,6 @@
+{
+  "name": "biomedical-pbl-report-materials",
+  "private": true,
+  "description": "Optional Word authoring dependency for the scientific presentation materials",
+  "dependencies": {"docx": "9.6.1"}
+}

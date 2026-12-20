@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei" fill="#202A34">
+<rect width="1280" height="720" fill="#FCFCFA"/>
+<g id="headline"><text x="56" y="83" font-size="36" font-weight="bold">七项任务平均提高 1.12 个 AUROC 百分点</text>
+<text x="57" y="137" font-size="24" fill="#69727D">每项任务先平均 7 次训练，再让 7 项任务等权。横轴越向右，近邻评分的排序增益越大。</text></g>
+<g id="forest-labels"><text x="56" y="242" font-size="20">ZhangLab 胸片</text><text x="56" y="288" font-size="20">CheXpert 胸片</text><text x="56" y="334" font-size="20">SARS-CoV-2 CT</text><text x="56" y="380" font-size="20">ISIC 2018</text><text x="56" y="426" font-size="20">Br35H MRI</text><text x="56" y="472" font-size="20">APTOS 2019</text><text x="56" y="518" font-size="20">OCT2017</text></g>
+<!-- chart-plot-area: 309,200,837,545 -->
+<g id="chartArea">
+<path d="M309 200 V545 M441 200 V545 M573 200 V545 M705 200 V545" fill="none" stroke="#DEE3E6" stroke-width="2"/>
+<line x1="309" x2="309" y1="200" y2="545" stroke="#69727D" stroke-width="2"/>
+<path d="M356.90 236 H464.13 M366.84 282 H464.78 M396.63 328 H527.67 M320.35 374 H451.84 M357.22 420 H424.82 M599.48 466 H767.17 M388.75 512 H508.59" fill="none" stroke="#008C82" stroke-width="3"/>
+<circle cx="410.51" cy="236" r="7" fill="#008C82"/><circle cx="415.81" cy="282" r="7" fill="#008C82"/><circle cx="462.15" cy="328" r="7" fill="#008C82"/><circle cx="386.09" cy="374" r="7" fill="#008C82"/><circle cx="391.02" cy="420" r="7" fill="#008C82"/><circle cx="683.33" cy="466" r="7" fill="#008C82"/><circle cx="448.67" cy="512" r="7" fill="#008C82"/>
+<text x="309" y="579" text-anchor="middle" font-size="20">0</text><text x="441" y="579" text-anchor="middle" font-size="20">1</text><text x="573" y="579" text-anchor="middle" font-size="20">2</text><text x="705" y="579" text-anchor="middle" font-size="20">3</text><text x="837" y="579" text-anchor="middle" font-size="20">4</text>
+<text x="573" y="619" text-anchor="middle" font-size="20">近邻 − 全库（AUROC 百分点）</text></g>
+<g id="forest-estimates"><text x="880" y="195" text-anchor="end" font-size="18" fill="#69727D">点估计</text><text x="880" y="242" text-anchor="end" font-size="20">+0.77</text><text x="880" y="288" text-anchor="end" font-size="20">+0.81</text><text x="880" y="334" text-anchor="end" font-size="20">+1.16</text><text x="880" y="380" text-anchor="end" font-size="20">+0.58</text><text x="880" y="426" text-anchor="end" font-size="20">+0.62</text><text x="880" y="472" text-anchor="end" font-size="20">+2.84</text><text x="880" y="518" text-anchor="end" font-size="20">+1.06</text></g>
+<g id="main-result"><text x="1030" y="306" text-anchor="middle" font-family="Arial" font-size="64" fill="#008C82" font-weight="bold">+1.12</text><text x="1030" y="351" text-anchor="middle" font-size="24">平均增益</text>
+<text x="1030" y="444" text-anchor="middle" font-size="28" font-weight="bold">84.79% → 85.91%</text><text x="1030" y="488" text-anchor="middle" font-size="20" fill="#69727D">全库评分 → 近邻评分</text><text x="1030" y="570" text-anchor="middle" font-size="20" fill="#008C82">7 项任务平均差值均为正</text></g>
+<g id="source"><text x="56" y="673" font-size="18" fill="#69727D">数据来自 dataset_summary.csv。线为固定模型下的图像级条件 95% 区间，未作多重比较校正。</text><text x="1222" y="685" text-anchor="end" font-size="18" fill="#69727D">08</text></g></svg>

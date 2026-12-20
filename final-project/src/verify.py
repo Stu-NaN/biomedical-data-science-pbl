@@ -44,8 +44,8 @@ def verify():
         and res["oct_group_check"]["kept_groups"] == 408
     )
     assert len(list((base / "figures").glob("*.png"))) == 5
-    doc = next((base / "paper").glob("*.docx"))
-    deck = next((base / "talk").glob("*.pptx"))
+    doc = base / "paper/相似参照与医学图像异常排序.docx"
+    deck = base / "talk/相似参照与异常排序_科研重设计版.pptx"
     with zipfile.ZipFile(doc) as z:
         assert z.testzip() is None
         root = ET.fromstring(z.read("word/document.xml"))

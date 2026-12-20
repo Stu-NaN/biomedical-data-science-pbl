@@ -2,7 +2,7 @@
 
 **南铂山｜人工智能与数据科学：生物医药中的方法与实践｜2026 年课程大作业**
 
-[论文 PDF](paper/相似参照与医学图像异常排序.pdf) · [论文 Word](paper/相似参照与医学图像异常排序.docx) · [课堂汇报 PPTX](talk/相似参照与异常排序_课堂汇报.pptx) · [课堂汇报 PDF](talk/相似参照与异常排序_课堂汇报.pdf) · [逐页讲稿与答辩 Markdown](talk/逐页讲稿与答辩.md) · [逐页讲稿与答辩 Word](talk/教师反馈修订版_逐页讲稿与答辩.docx) · [读懂手册](docs/异常检测与本项目读懂手册.docx) · [数据来源与字典](data/README.md) · [分析计划与变更](PLAN.md)
+[论文 PDF](paper/相似参照与医学图像异常排序.pdf) · [论文 Word](paper/相似参照与医学图像异常排序.docx) · [课堂汇报 PPTX](talk/相似参照与异常排序_科研重设计版.pptx) · [课堂汇报 PDF](talk/相似参照与异常排序_科研重设计版.pdf) · [逐页讲稿与答辩 Markdown](talk/逐页讲稿与答辩.md) · [逐页讲稿与答辩 Word](talk/科研重设计版_逐页口语稿.docx) · [读懂手册](docs/研究问题与答辩读懂手册.docx) · [数据来源与字典](data/README.md) · [分析计划与变更](PLAN.md)
 
 从本人双视图异常检测项目保存的七项实验出发，固定已训练模型和图像，只改变估计逐位置标准差的参照集合。清理后 7,261 张图像，七项任务等权的 AUROC 从全库的 **84.79%** 上升到近邻的 **85.91%**。这个比较不能替代与原始评分的比较：在 OCT 上，近邻比全库高 1.06 个百分点，却比原始分数低 0.19 个百分点。
 
@@ -17,6 +17,7 @@ python -m pip install -r requirements.txt
 python src/analyze.py
 python src/figures.py
 python src/verify.py
+python src/verify_redesign.py
 ```
 
 作图需安装微软雅黑或 Noto Sans CJK SC 等中文字体。统计与绘图实测 Python 3.12.13、NumPy 2.5.5、pandas 3.1.2、Matplotlib 3.11.2；Office 文件生成实测 python-docx 1.2.0、python-pptx 1.0.2。`verify.py` 仅需标准库，核对归档结果、Word 主表与每页 PPT 备注。不同平台的小数尾位、字体和二进制元数据可能不同，比较数值而非生成文件的字节。
@@ -39,11 +40,11 @@ python src/verify.py
 
 ```bash
 python src/paper.py
-python src/talk.py
+python src/talk.py --ppt-master-root "C:/Users/A/.codex/skills/ppt-master"
 soffice --headless --convert-to pdf --outdir paper paper/相似参照与医学图像异常排序.docx
 ```
 
-`paper/manuscript.txt` 为排版源文，`===` 表示换页，`%` 和 `!` 引入表和图。表中实测值与图表从数据文件读入，正文、说明和讲稿基于本次归档结果撰写，不会随新数据自动改写。`talk/逐页讲稿与答辩.md` 的 12 个定时段写入演讲者备注；现场用时计划约 9 分 50 秒，留 10 秒机动。PDF 由 LibreOffice 26.2.4.2 在 Windows 上排版。使用 Word、微软雅黑、宋体、Arial 和 Times New Roman 可接近原版；以 PDF 为固定版面。
+`paper/manuscript.txt` 为排版源文，`===` 表示换页，`%` 和 `!` 引入表和图。表中实测值与图表从数据文件读入，正文、说明和讲稿基于本次归档结果撰写，不会随新数据自动改写。`talk/逐页讲稿与答辩.md` 的 12 段口语稿写入演讲者备注。正文约 2,405 个汉字，按约 10 分钟编排，尚未真人计时。语速和公式停顿会影响现场时长。PDF 由 LibreOffice 26.2.4.2 在 Windows 上排版。使用 Word、微软雅黑、宋体、Arial 和 Times New Roman 可接近原版；以 PDF 为固定版面。
 
 ## 复现边界与 AI 使用
 
@@ -55,5 +56,22 @@ soffice --headless --convert-to pdf --outdir paper paper/相似参照与医学�
 本修订版把异常检测的基本流程、既有网络、本文的后处理评分比较和证据边界分开说明。新增读懂手册、课程要求对照表和答辩备查，不改变结果数据。
 
 - `docs/异常检测与本项目读懂手册.md`
-- `docs/课程要求对照与提交自查.md`
+- `docs/课程要求对照与提交自查_科研重设计版.md`
 - `talk/逐页讲稿与答辩.md`
+
+
+## 科研汇报重设计
+
+新版入口为 `talk/相似参照与异常排序_科研重设计版.pptx`，PDF 同名。12 页均为可编辑 DrawingML 形状。公式、代码、森林图与点图重新绘制，没有使用原始临床影像。教学数字明确标注，实验结果保持不变。旧版课堂汇报保留供回溯。
+
+- [逐页图文口语稿 Word](talk/科研重设计版_逐页口语稿.docx)
+- [逐页图文口语稿 PDF](talk/科研重设计版_逐页口语稿.pdf)
+- [研究问题与答辩手册 Word](docs/研究问题与答辩读懂手册.docx)
+- [研究问题与答辩手册 PDF](docs/研究问题与答辩读懂手册.pdf)
+- [验收与协作记录](talk/科研重设计_验收记录.md)
+
+内容组织参考用户指定的 nature-paper2ppt，页面执行使用 ppt-master。Claude 对叙事、统计表述和版式进行了三轮审阅。采纳了等高数字、公式下标、参照类评估图的区分、事后敏感性分析标记和逐任务点估计等修改。没有期刊发表或认可含义。
+
+`talk/scientific-redesign/svg_output/` 是可编辑 SVG 页面源，`notes/total.md` 是纯口语备注源，`render/` 是实际 PPTX 导出 PDF 后的页面图。`src/finalize_pptx.py` 根据字体度量修正单行文本框，避免跨 Office 渲染时自动折行。自定义图表由可编辑形状组成，没有内嵌 Excel 数据表。
+
+需要重排 Word 时，先安装 Node 依赖 `npm install`，再运行 `node src/build_materials.cjs talk/scientific-redesign/materials talk/scientific-redesign/render talk`。该命令会把两份 Word 写到 talk，读懂手册可复制至 docs。重建 PPT 需要已安装的 ppt-master 和 Windows 微软雅黑、Arial、Consolas 字体。仅核对归档结果与图表坐标无需这些排版工具。

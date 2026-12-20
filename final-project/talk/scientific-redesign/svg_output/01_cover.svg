@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="cover">
+  <rect x="0" y="0" width="1280" height="720" fill="#FCFCFA"/>
+  <g id="cover-kicker">
+    <text x="58" y="61" style="font-family:Microsoft YaHei;font-size:18;font-weight:bold;fill:#008C82">医学图像 · 异常排序 · 回顾性比较</text>
+  </g>
+  <g id="cover-title">
+    <text x="56" y="157" style="font-family:Microsoft YaHei;font-size:52;font-weight:bold;fill:#202A34">相似参照</text>
+    <text x="56" y="224" style="font-family:Microsoft YaHei;font-size:52;font-weight:bold;fill:#202A34">能让异常图排得更靠前吗？</text>
+  </g>
+  <g id="sample-size-comparison">
+    <text x="70" y="418" style="font-family:Arial;font-size:120;font-weight:bold;fill:#3277A8">512</text>
+    <text x="320" y="412" style="font-family:Microsoft YaHei;font-size:36;font-weight:bold;fill:#69727D">张参照</text>
+    <line x1="548" y1="390" x2="690" y2="390" stroke="#DEE3E6" stroke-width="5"/>
+    <polygon points="690,378 714,390 690,402" fill="#DEE3E6"/>
+    <text x="779" y="418" style="font-family:Arial;font-size:120;font-weight:bold;fill:#008C82">32</text>
+    <text x="983" y="412" style="font-family:Microsoft YaHei;font-size:36;font-weight:bold;fill:#202A34">张参照</text>
+    <text x="77" y="479" style="font-family:Microsoft YaHei;font-size:24;fill:#69727D">用全部参照估计每个位置的波动</text>
+    <text x="785" y="479" style="font-family:Microsoft YaHei;font-size:24;fill:#008C82">只用最相似的参照估计波动</text>
+  </g>
+  <g id="cover-message">
+    <line x1="58" y1="552" x2="1222" y2="552" stroke="#DEE3E6" stroke-width="2"/>
+    <text x="58" y="601" style="font-family:Microsoft YaHei;font-size:28;font-weight:bold;fill:#202A34">固定模型和图像，比较两种异常评分。</text>
+    <text x="58" y="648" style="font-family:Microsoft YaHei;font-size:18;fill:#69727D">7 项影像任务   /   49 组训练结果   /   7,261 张评估图像</text>
+  </g>
+  <g id="cover-author">
+    <text x="1222" y="686" text-anchor="end" style="font-family:Microsoft YaHei;font-size:18;fill:#69727D">南铂山  ·  2026.12</text>
+  </g>
+</svg>
+

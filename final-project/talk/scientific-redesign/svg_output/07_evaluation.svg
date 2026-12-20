@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei" fill="#202A34">
+<rect width="1280" height="720" fill="#FCFCFA"/>
+<g id="headline"><text x="56" y="83" font-size="36" font-weight="bold">怎么知道异常图排得更靠前了？</text>
+<text x="57" y="137" font-size="24" fill="#69727D">7 项任务 × 7 次训练，共 7,261 张清理后的评估图。同一批图分别用两种方法打分。</text></g>
+<g id="auc-definition"><text x="56" y="224" font-size="24" font-weight="bold">AUROC 逐对比较排序</text><text x="56" y="277" font-size="24">抽一张异常图，再抽一张参照类评估图</text>
+<text x="56" y="337" font-size="24" fill="#008C82">异常分数更高</text><text x="458" y="337" text-anchor="end" font-size="28" font-weight="bold" fill="#008C82">1 分</text>
+<text x="56" y="389" font-size="24">两个分数相同</text><text x="458" y="389" text-anchor="end" font-size="28" font-weight="bold">0.5 分</text>
+<text x="56" y="441" font-size="24" fill="#C26A4A">异常分数更低</text><text x="458" y="441" text-anchor="end" font-size="28" font-weight="bold" fill="#C26A4A">0 分</text>
+<line x1="56" x2="458" y1="473" y2="473" stroke="#DEE3E6" stroke-width="2"/>
+<text x="56" y="521" font-size="24">把所有跨类图像对的得分取平均</text><text x="56" y="565" font-size="20" fill="#69727D">随机排序约为 0.5，全部排对为 1</text></g>
+<g id="example-divider"><line x1="520" x2="520" y1="201" y2="574" stroke="#DEE3E6" stroke-width="2"/></g>
+<g id="real-example"><text x="579" y="224" font-size="24" font-weight="bold">真实例子 · CheXpert 第 0 次训练</text>
+<text x="579" y="281" font-size="28">250 × 250 = 62,500 对</text>
+<text x="579" y="344" font-size="24" fill="#008C82">改善 +798</text><text x="832" y="344" font-size="24" fill="#C26A4A">损失 −430</text><text x="1060" y="344" font-size="24" font-weight="bold">净 +368</text>
+<text x="579" y="386" font-size="20" fill="#69727D">以上均为“等效完整图像对数”，已计入平手权重</text>
+<text x="579" y="465" font-size="42" font-family="Arial" font-weight="bold" fill="#008C82">368 ÷ 62,500 = 0.005888</text>
+<text x="579" y="521" font-size="28">AUROC 增加 0.5888 个百分点</text><text x="579" y="565" font-size="20" fill="#69727D">78.4400% → 79.0288%</text></g>
+<g id="boundary"><line x1="56" x2="1224" y1="609" y2="609" stroke="#DEE3E6" stroke-width="2"/>
+<text x="56" y="660" font-size="20">一张图会参与许多次配对。净增加的 368 是排序得分的变化，不能当作检出的患者人数。</text><text x="1222" y="685" text-anchor="end" font-size="18" fill="#69727D">07</text></g></svg>
