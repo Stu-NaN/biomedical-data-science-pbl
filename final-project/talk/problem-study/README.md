@@ -17,7 +17,7 @@
 从 `final-project` 运行。前两个命令用标准库交叉核验原归档、补充计数和图表，检查备注与 Word 页面图。公开汇总可以复算平均数和差值，无法从汇总反推逐图分数和原图。
 
 ```powershell
-python src/verify.py
+python src/verify_paper_revised.py
 python talk/problem-study/verify_study.py
 ```
 
@@ -27,7 +27,7 @@ python talk/problem-study/verify_study.py
 python talk/problem-study/check_chest.py --source ARCHIVE --out chest_checks_copy.csv
 ```
 
-页面源为 `svg_output/`，备注源为 `materials/notes.json` 和 `notes/total.md`。保留此前版式，使用 ppt-master 导出并用项目保存的 nature-paper2ppt 脚本检查结构。前版 Claude 参与表达审阅，本轮内容与补算由 Codex 完成。约 2,176 个照读汉字，按 9 分 25 秒编排，未真人计时。离线 HTML 单独打开，和 PowerPoint 分别翻页。以下可选排版命令请在副本运行，需 ppt-master、LibreOffice、Poppler、Windows 字体和 `requirements.txt` 中的 Python 依赖。
+页面源为 `svg_output/`，备注源为 `materials/notes.json` 和 `notes/total.md`。保留此前版式，使用 ppt-master 导出并用项目保存的 nature-paper2ppt 脚本检查结构。Claude 审阅前版表达和本轮论文节选，建议分开报告整体排序与前 50 张，复查纠错是否改变方向。由 Codex 补算并同步到论文和讲稿。约 2,169 个照读汉字，按 9 分 25 秒编排，未真人计时。离线 HTML 单独打开，和 PowerPoint 分别翻页。以下可选排版命令请在副本运行，需 ppt-master、LibreOffice、Poppler、Windows 字体和 `requirements.txt` 中的 Python 依赖。
 
 ```powershell
 $env:PYTHONUTF8='1'

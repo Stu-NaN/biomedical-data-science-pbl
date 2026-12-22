@@ -10,8 +10,8 @@
 <text x="58" y="278" font-size="28" font-family="Microsoft YaHei" fill="#69727D" text-anchor="start">用相似参照估计误差波动，能否让异常图像排得更靠前？</text>
 </g>
 <g id="review-scenario">
-<text x="56" y="395" font-size="36" font-family="Microsoft YaHei" fill="#202A34" text-anchor="start" font-weight="bold">假设有 500 张胸片，只能先看 50 张。</text>
-<text x="58" y="452" font-size="24" font-family="Microsoft YaHei" fill="#008C82" text-anchor="start" font-weight="bold">同一批图，换一种打分方式，前 50 张里能多看到几张异常图？</text>
+<text x="56" y="395" font-size="36" font-family="Microsoft YaHei" fill="#202A34" text-anchor="start" font-weight="bold">异常片和参照片，哪张排在前面？</text>
+<text x="58" y="452" font-size="24" font-family="Microsoft YaHei" fill="#008C82" text-anchor="start" font-weight="bold">再看 500 张胸片中，前 50 张能排进多少张异常片？</text>
 <rect x="58" y="501" width="18" height="34" fill="#008C82"/>
 <rect x="81" y="501" width="18" height="34" fill="#008C82"/>
 <rect x="104" y="501" width="18" height="34" fill="#008C82"/>

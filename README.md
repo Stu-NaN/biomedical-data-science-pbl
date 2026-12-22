@@ -6,7 +6,7 @@
 
 ## 课程大作业 · 2026 年 12 月
 
-[相似参照能否改善医学图像的异常排序？](final-project/README.md) · [论文 PDF](final-project/paper/相似参照与医学图像异常排序.pdf) · [Word](final-project/paper/相似参照与医学图像异常排序.docx) · [课堂汇报](final-project/talk/相似参照与异常排序_课堂汇报.pptx) · [讲稿与答辩](final-project/talk/逐页讲稿与答辩.md)
+[相似参照能否改善医学图像的异常排序？](final-project/README.md) · [论文 PDF](final-project/paper/问题驱动版/相似参照与医学图像异常排序_南铂山.pdf) · [Word](final-project/paper/问题驱动版/相似参照与医学图像异常排序_南铂山.docx) · [14 页课堂汇报](final-project/talk/问题驱动版/医学图像异常排序_问题驱动版.pptx) · [逐页稿](final-project/talk/问题驱动版/逐页口语稿_含投影片.docx) · [答辩手册](final-project/talk/问题驱动版/答辩手册_研究问题与代码.docx)
 
 七项影像任务的配对再分析。项目目录提供数据来源、汇总计数、复现脚本和 AI 核验说明，不含原始影像或逐图评分。
 

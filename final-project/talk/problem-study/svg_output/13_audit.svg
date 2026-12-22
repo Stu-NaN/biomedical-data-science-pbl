@@ -13,4 +13,4 @@
 <text x="464" y="495" font-size="24">“相似”由 ImageNet 特征定义</text><text x="464" y="535" font-size="20" fill="#69727D">可能受设备、亮度或裁剪影响</text>
 <text x="946" y="495" font-size="24">尚缺患者独立验证</text><text x="946" y="535" font-size="20" fill="#69727D">也未开展外部中心验证</text></g>
 <g id="ai-disclosure"><line x1="56" x2="1224" y1="581" y2="581" stroke="#DEE3E6" stroke-width="2"/>
-<text x="56" y="626" font-size="20">Codex 辅助写代码、复算与制图，Claude 参与前版审阅。配对计数与另算 AUROC 计算交叉核对。</text><text x="56" y="666" font-size="18" fill="#69727D">固定模型下的条件区间未包含重新训练或跨中心变化。自动复算也无法验证未知的真实患者身份。</text><text x="1222" y="685" text-anchor="end" font-size="18" fill="#69727D">13</text></g></svg>
+<text x="56" y="626" font-size="20">Codex 辅助复算，Claude 审阅论文节选。纠正配对后，近邻与原始评分在清理前的 49 组胜负未变。</text><text x="56" y="666" font-size="18" fill="#69727D">固定模型下的条件区间未包含重新训练或跨中心变化。自动复算也无法验证未知的真实患者身份。</text><text x="1222" y="685" text-anchor="end" font-size="18" fill="#69727D">13</text></g></svg>
