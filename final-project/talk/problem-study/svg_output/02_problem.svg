@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei" fill="#202A34">
+<rect x="0" y="0" width="1280" height="720" fill="#FCFCFA"/>
+<g id="headline">
+<text x="56" y="83" font-size="36" font-family="Microsoft YaHei" fill="#202A34" text-anchor="start" font-weight="bold">为什么要改评分？原始误差会把部分胸片排反</text>
+<text x="57" y="137" font-size="24" font-family="Microsoft YaHei" fill="#69727D" text-anchor="start">CheXpert 胸片 · 种子 0　｜　250 张异常图和 250 张参照类评估图，两两比较得到 62,500 对。</text>
+</g>
+<g id="meaning">
+<text x="56" y="216" font-size="24" font-family="Microsoft YaHei" fill="#202A34" text-anchor="start" font-weight="bold">模型重建图像特征，重建得越不像，误差越大。若参照类图得分更高，这一对就排反了。</text>
+</g>
+<g id="raw-errors">
+<text x="57" y="309" font-size="24" font-family="Microsoft YaHei" fill="#202A34" text-anchor="start">直接按原始误差排序</text>
+<rect x="360" y="284" width="611" height="32" fill="#EEF1F4"/>
+<rect x="360" y="284" width="143.678" height="32" fill="#C26A4A"/>
+<text x="1000" y="310" font-size="24" font-family="Microsoft YaHei" fill="#C26A4A" text-anchor="start" font-weight="bold">14,697 对排反</text>
+<text x="360" y="346" font-size="20" font-family="Microsoft YaHei" fill="#C26A4A" text-anchor="start">23.52% 的跨类配对</text>
+</g>
+<g id="global-errors">
+<text x="57" y="420" font-size="24" font-family="Microsoft YaHei" fill="#202A34" text-anchor="start">按全库波动调整后排序</text>
+<rect x="360" y="395" width="611" height="32" fill="#EEF1F4"/>
+<rect x="360" y="395" width="131.732" height="32" fill="#3277A8"/>
+<text x="1000" y="421" font-size="24" font-family="Microsoft YaHei" fill="#3277A8" text-anchor="start" font-weight="bold">13,475 对排反</text>
+<text x="360" y="457" font-size="20" font-family="Microsoft YaHei" fill="#3277A8" text-anchor="start">21.56% 的跨类配对</text>
+</g>
+<g id="hypothesis">
+<line x1="56" y1="486" x2="1224" y2="486" stroke="#DEE3E6" stroke-width="2"/>
+<text x="56" y="533" font-size="28" font-family="Microsoft YaHei" fill="#202A34" text-anchor="start" font-weight="bold">全库法对每张图都用同一套位置权重。如果相似图的波动规律不同呢？</text>
+<text x="56" y="581" font-size="24" font-family="Microsoft YaHei" fill="#008C82" text-anchor="start">待检验的想法：让容易波动的位置少影响总分。代价是参照变少，波动也可能估得不准。</text>
+</g>
+<g id="footer">
+<line x1="56" y1="615" x2="1224" y2="615" stroke="#DEE3E6" stroke-width="2"/>
+<text x="56" y="661" font-size="18" font-family="Microsoft YaHei" fill="#69727D" text-anchor="start">来源：CheXpert 归档与 chest_checks.csv。两种评分本次均无平分。配对会重复使用同一张图，不能把对数当作人数。</text>
+<text x="1222" y="682" font-size="18" font-family="Microsoft YaHei" fill="#69727D" text-anchor="end">02</text>
+</g>
+</svg>

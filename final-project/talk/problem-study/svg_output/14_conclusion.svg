@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="ending" font-family="Microsoft YaHei" fill="#202A34">
+<rect width="1280" height="720" fill="#FCFCFA"/>
+<g id="conclusion"><text x="56" y="99" font-size="42" font-weight="bold">用相似图估计波动，平均排序更好</text>
+<text x="57" y="157" font-size="24" fill="#69727D">这项工作比较已有模型的打分方式。网络、评估图和全库均值固定，改变逐位置标准差的来源。</text></g>
+<g id="takeaway"><text x="58" y="291" font-family="Arial" font-size="120" font-weight="bold" fill="#008C82">+1.12</text><text x="451" y="284" font-size="28">AUROC 百分点</text><text x="58" y="347" font-size="24">相似 32 张的逐位置尺度，相对全库尺度的七任务等权平均增益</text></g>
+<g id="exception"><line x1="56" x2="1224" y1="396" y2="396" stroke="#DEE3E6" stroke-width="2"/>
+<text x="56" y="451" font-size="28" font-weight="bold" fill="#C26A4A">胸片事后模拟</text><text x="360" y="451" font-size="24">前 50 张中，近邻比全库平均多排进 1.71 张异常图。</text>
+<text x="56" y="511" font-size="28" font-weight="bold">视网膜 OCT</text><text x="360" y="511" font-size="24">近邻超过全库，却没有超过原始评分。</text></g>
+<g id="closing"><text x="56" y="623" font-size="28" font-weight="bold">下一步按患者分组，预先定好复核名额，换一家医院再验证。</text>
+<text x="56" y="674" font-size="18" fill="#69727D">本次回顾性结果支持继续研究这种评分方法，尚不能说明个体差异是原因，也不能用于推断临床获益。</text><text x="1222" y="685" text-anchor="end" font-size="18" fill="#69727D">14</text></g></svg>

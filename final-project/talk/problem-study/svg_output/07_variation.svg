@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei" fill="#202A34">
+<rect x="0" y="0" width="1280" height="720" fill="#FCFCFA"/>
+<g id="headline">
+<text x="56" y="83" font-size="36" font-family="Microsoft YaHei" fill="#202A34" text-anchor="start" font-weight="bold">近邻说某处波动大，实际也更大吗？</text>
+<text x="57" y="137" font-size="24" font-family="Microsoft YaHei" fill="#69727D" text-anchor="start">事后检查 · 只看 CheXpert 的 250 张参照类评估胸片。这些图没有进入 512 张训练参照库。</text>
+</g>
+<g id="split">
+<text x="56" y="220" font-size="28" font-family="Microsoft YaHei" fill="#202A34" text-anchor="start" font-weight="bold">每个格子都单独分组</text>
+<text x="56" y="285" font-size="24" font-family="Microsoft YaHei" fill="#202A34" text-anchor="start">先用各自的 32 张近邻估计波动。</text>
+<text x="56" y="339" font-size="24" font-family="Microsoft YaHei" fill="#202A34" text-anchor="start">按估计值把 250 张评估图对半分。</text>
+<text x="56" y="393" font-size="24" font-family="Microsoft YaHei" fill="#202A34" text-anchor="start">再用组内 125 张图的实际误差，</text>
+<text x="56" y="433" font-size="24" font-family="Microsoft YaHei" fill="#202A34" text-anchor="start">算出这一格实际的标准差。</text>
+<line x1="542" y1="195" x2="542" y2="481" stroke="#DEE3E6" stroke-width="2"/>
+</g>
+<g id="metric">
+<text x="608" y="220" font-size="24" font-family="Microsoft YaHei" fill="#202A34" text-anchor="start" font-weight="bold">组内实测标准差的平均值</text>
+</g>
+<g id="low_sd">
+<text x="608" y="273" font-size="20" font-family="Microsoft YaHei" fill="#3277A8" text-anchor="start" font-weight="bold">预估波动小的一半  ·  125 张</text>
+<rect x="608" y="294" width="334.274" height="29" fill="#3277A8"/>
+<text x="1102" y="321" font-size="28" font-family="Arial" fill="#3277A8" text-anchor="start" font-weight="bold">0.0427</text>
+</g>
+<g id="high_sd">
+<text x="608" y="387" font-size="20" font-family="Microsoft YaHei" fill="#008C82" text-anchor="start" font-weight="bold">预估波动大的一半  ·  125 张</text>
+<rect x="608" y="408" width="410.91" height="29" fill="#008C82"/>
+<text x="1102" y="435" font-size="28" font-family="Arial" fill="#008C82" text-anchor="start" font-weight="bold">0.0525</text>
+</g>
+<g id="diagnosis">
+<line x1="56" y1="504" x2="1224" y2="504" stroke="#DEE3E6" stroke-width="2"/>
+<text x="56" y="556" font-size="28" font-family="Microsoft YaHei" fill="#008C82" text-anchor="start" font-weight="bold">近邻能区分一部分波动差异。它能不能改善整张图的排序，还得另算。</text>
+<text x="56" y="596" font-size="20" font-family="Microsoft YaHei" fill="#69727D" text-anchor="start">分组随格子变化。先在组内算标准差，再平均 6,272 个位置和 7 次训练结果。</text>
+</g>
+<g id="footer">
+<line x1="56" y1="615" x2="1224" y2="615" stroke="#DEE3E6" stroke-width="2"/>
+<text x="56" y="661" font-size="18" font-family="Microsoft YaHei" fill="#69727D" text-anchor="start">来源：chest_checks.csv。柱长从 0 起。两组数据来自同一批评估图，结果不能确定差异来自设备、解剖结构还是其他因素。</text>
+<text x="1222" y="682" font-size="18" font-family="Microsoft YaHei" fill="#69727D" text-anchor="end">07</text>
+</g>
+</svg>
